@@ -1,0 +1,29 @@
+.author-avatar {
+    width: 48px;
+    height: 48px;
+}
+
+.description-card {
+    border-radius: 8px;
+    overflow: hidden;
+    box-shadow: 0 2px 6px rgba(0,0,0,0.1);
+}
+
+.featured-card {
+    border: 1px solid #ddd;
+    border-radius: 8px;
+}
+
+.featured-image-placeholder {
+    background-color: #f0f0f0;
+    height: 80px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    color: #888;
+}
+
+.featured-icons span {
+    font-size: 1.2rem;
+    margin: 0 4px;
+}

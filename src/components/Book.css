@@ -1,0 +1,31 @@
+.card{
+    border: 1px solid #e3e6f0 !important;
+    box-shadow: 0 5px 21px 0 rgb(0 0 0 / 8%);
+}
+.book_reviews .star{
+    color: #FFC107;
+    font-size: 20px;
+}
+.book_image img{
+    border-radius: 10px;
+}
+.grid-row .book_image img{
+    width: 100%;
+}
+.book_details_author {
+    font-weight: 600;
+    color: #333;
+    line-height: 30px;
+}
+.book_details_description{
+    font-size: 15px;
+}
+.book__price{
+    font-size: 2.5rem;
+    font-weight: 500;
+}
+.grid-row .book_title{
+    min-height: 60px;
+    font-size: 1.5rem;
+    padding-top: 15px;
+}

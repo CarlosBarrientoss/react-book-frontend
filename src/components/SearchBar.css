@@ -1,0 +1,11 @@
+
+.search-bar input {
+    background-color: #f1f3f4;
+    color: #202124;
+    font: 500 14px / 20px "Google Sans", Arial, Helvetica, sans-serif;
+    font-size: 16px;
+    letter-spacing: 0.50px;
+    line-height: 29px;
+    margin: 0;
+    padding-left: 15px;
+}

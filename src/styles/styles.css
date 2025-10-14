@@ -1,0 +1,25 @@
+header{
+    background: #014d7d;
+    color: #fff;
+}
+.nav-link{
+    color: #fff !important;
+    font-weight: 600;
+}
+.shopping-cart-icon{
+    font-size: 37px;
+    cursor: pointer;
+}
+.shopping-cart-badge{
+    margin-left: -20px;
+}
+.main-container{
+    display: flex;
+    flex-direction: column;
+    min-height: 75vh;
+}
+footer{
+    background: #333;
+    color: #aaa;
+    padding: 15px;
+}
